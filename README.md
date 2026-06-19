@@ -1,4 +1,4 @@
-# Hi, I'm Aryan 👋
+# Hi, I'm Aryan Khanna👋
 
 🎓 BTech CSE (AIML) Student
 💡 Focused on Machine Learning, Data Science, and Backend Development
